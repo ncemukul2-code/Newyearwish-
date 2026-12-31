@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="fx"></canvas><audio id="music" src="assets/song.mp3" loop></audio>
+<button id="sound">♪ Music</button>
+<main>
+<section id="home">
+ <div class="write"><div class="stick">
+  <svg viewBox="0 0 630 200" aria-label="I love you"><path id="ink" pathLength="1" d="M30 45C50 30 80 30 75 50C68 85 55 125 38 130C22 133 22 112 48 108M130 110C160 90 185 40 170 32C155 25 148 80 150 110C152 135 170 135 185 115M226 95C222 82 196 83 192 108C188 135 222 140 228 110C229 98 222 85 215 86C222 100 235 100 245 90M252 82C262 85 252 130 270 130C285 128 298 105 296 85C297 100 304 102 314 98M318 112C335 108 355 92 340 84C325 78 312 95 315 112C318 135 345 134 365 112M405 85C415 75 418 90 410 112C405 135 430 135 455 82C445 130 435 180 405 184C385 182 410 145 475 110M516 95C510 82 484 85 480 110C478 138 512 136 518 108C518 95 510 85 505 86C512 100 525 100 538 90M545 85C550 85 535 130 552 130C568 128 578 100 582 82C578 105 570 130 588 130C597 130 604 122 610 112"/></svg>
+  <h1 id="hello"></h1><p>Dheere dheere scroll karo ↓</p>
+ </div></div>
+ <div id="gallery"></div>
+ <a class="btn" href="#film">Ab film dekho</a>
+</section>
+<section id="film"><h2>Aath baatein, ek film</h2>
+ <div id="screen"><img id="bg" alt=""><img id="frame" alt=""><div id="bar"><i></i></div></div>
+ <div class="row"><button data-f="-1">Peeche</button><button id="play">▶ Play</button><button data-f="1">Aage</button></div>
+</section>
+<section id="shayari"><h2>Shayari</h2><div class="card" id="sher"></div>
+ <button class="btn" id="next">Agli shayari</button><h2>Ghazal</h2><div id="ghazals"></div></section>
+<section id="game"><h2>Is pal ka gaana</h2><p>Mood chuno, phir 5 dil pakdo.</p>
+ <div class="row" id="moods"></div><div id="arena"></div><div class="card" id="result" hidden></div></section>
+<section id="letter"><h2>Ek khat</h2><div class="paper" id="typed"></div></section>
+<section id="wish"><h2>Happy New Year 2027</h2><p>Screen par kahin bhi tap karo, aatishbazi chalegi.</p>
+ <textarea id="msg" rows="3">Tumhara gift dekha, dil khush ho gaya ❤️ Happy New Year!</textarea>
+ <button class="btn" id="wa">WhatsApp par bhejo</button></section>
+</main>
+<nav><a href="#home">Home</a><a href="#film">Film</a><a href="#shayari">Shayari</a><a href="#game">Game</a><a href="#letter">Khat</a><a href="#wish">Wish</a></nav>
+<script src="config.js"></script><script src="app.js"></script></body></html>
